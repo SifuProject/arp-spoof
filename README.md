@@ -27,7 +27,7 @@ the target and the gateway, then restores the network state on exit.
 ## Installation
 
 ```bash
-git clone https://github.com/AdmMalven/arp-spoof.git
+git clone https://github.com/SifuProject/arp-spoof.git
 cd arp-spoof
 pip install scapy
 sudo chmod +x arp-spoof 
